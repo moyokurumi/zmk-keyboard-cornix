@@ -180,8 +180,6 @@
             bindings = <&kp FSLH &kp FSLH &kp FSLH &kp SPACE &kp ENTER
                         &kp FSLH &kp FSLH &kp FSLH &kp SPACE &kp ENTER>;
             label = "DOUBLE_ELLIPSIS";
-            wait-ms = <55>;
-            tap-ms = <15>;
         };
         Three_reader: Three_reader {
             compatible = "zmk,behavior-macro";
